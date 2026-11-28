@@ -1,0 +1,47 @@
+# Hi, I'm Srinivas Mahakud 👋
+
+**Senior Principal Architect** · Designing scalable, AI-ready systems
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-srinivas--mahakud-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srinivas-mahakud)
+
+I design and lead the architecture of large-scale systems, and I'm hands-on with the newer GenAI stack. This is where I keep the experiments, reference implementations and demos behind that work.
+
+## What I work on
+
+- **Solution & enterprise architecture:** system design, integration patterns, scalability and reliability
+- **Generative AI:** LLM applications, RAG and Graph RAG, AI agents, Model Context Protocol (MCP)
+- **Event-driven systems:** Apache Kafka and streaming architectures
+- **DevOps & CI/CD:** Jenkins, Docker, Maven, pipeline automation
+
+## Tech I use
+
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?logo=jenkins&logoColor=white)
+![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?logo=apachekafka&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
+
+<!-- Edit this list so it only shows tools you really use. -->
+
+## Featured projects
+
+| Project | What it is |
+|---|---|
+| [**spendly**](https://github.com/mahakud1/spendly) | Flask + SQLite expense tracker built spec-by-spec with Claude Code. Registration and login are done; expense tracking is in progress. |
+| [**react-springboot-postgresql**](https://github.com/mahakud1/react-springboot-postgresql) | Full-stack employee manager: React + Vite UI, Spring Boot REST API, PostgreSQL. |
+| [**rest-api-crud-example**](https://github.com/mahakud1/rest-api-crud-example) | Spring Boot 3 CRUD API with validation, structured error responses, Swagger UI and tests. |
+| [**agentic-ai-work**](https://github.com/mahakud1/agentic-ai-work) | Notes and reference material on agentic AI systems. |
+
+## Currently exploring
+
+- Graph RAG and knowledge-graph-backed retrieval
+- Agentic workflows and tool calling
+- Evaluating LLM output quality and reducing hallucinations
+
+## Let's connect
+
+The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/srinivas-mahakud).
