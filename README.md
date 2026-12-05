@@ -31,10 +31,10 @@ I design and lead the architecture of large-scale systems, and I'm hands-on with
 
 | Project | What it is |
 |---|---|
-| [**spendly**](https://github.com/mahakud1/spendly) | Flask + SQLite expense tracker built spec-by-spec with Claude Code. Registration and login are done; expense tracking is in progress. |
-| [**react-springboot-postgresql**](https://github.com/mahakud1/react-springboot-postgresql) | Full-stack employee manager: React + Vite UI, Spring Boot REST API, PostgreSQL. |
-| [**rest-api-crud-example**](https://github.com/mahakud1/rest-api-crud-example) | Spring Boot 3 CRUD API with validation, structured error responses, Swagger UI and tests. |
-| [**agentic-ai-work**](https://github.com/mahakud1/agentic-ai-work) | Notes and reference material on agentic AI systems. |
+| [**spendly**](https://github.com/techmustknow/spendly) | Flask + SQLite expense tracker built spec-by-spec with Claude Code. Registration and login are done; expense tracking is in progress. |
+| [**react-springboot-postgresql**](https://github.com/techmustknow/react-springboot-postgresql) | Full-stack employee manager: React + Vite UI, Spring Boot REST API, PostgreSQL. |
+| [**rest-api-crud-example**](https://github.com/techmustknow/rest-api-crud-example) | Spring Boot 3 CRUD API with validation, structured error responses, Swagger UI and tests. |
+| [**agentic-ai-work**](https://github.com/techmustknow/agentic-ai-work) | Notes and reference material on agentic AI systems. |
 
 ## Currently exploring
 
