@@ -35,6 +35,7 @@ I design and lead the architecture of large-scale systems, and I'm hands-on with
 | [**react-springboot-postgresql**](https://github.com/techmustknow/react-springboot-postgresql) | Full-stack employee manager: React + Vite UI, Spring Boot REST API, PostgreSQL. |
 | [**rest-api-crud-example**](https://github.com/techmustknow/rest-api-crud-example) | Spring Boot 3 CRUD API with validation, structured error responses, Swagger UI and tests. |
 | [**agentic-ai-work**](https://github.com/techmustknow/agentic-ai-work) | Notes and reference material on agentic AI systems. |
+| [**diagram-examples**](https://github.com/techmustknow/diagram-examples) | Example architecture and pipeline diagrams (CI/CD, Kafka events, RAG) as HTML/SVG, built with agent skills. |
 
 ## Currently exploring
 
