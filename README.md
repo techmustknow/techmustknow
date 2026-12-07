@@ -34,6 +34,7 @@ I design and lead the architecture of large-scale systems, and I'm hands-on with
 | [**spendly**](https://github.com/techmustknow/spendly) | Flask + SQLite expense tracker built spec-by-spec with Claude Code. Registration and login are done; expense tracking is in progress. |
 | [**agentic-ai-work**](https://github.com/techmustknow/agentic-ai-work) | Notes and reference material on agentic AI systems. |
 | [**diagram-examples**](https://github.com/techmustknow/diagram-examples) | Example architecture and pipeline diagrams (CI/CD, Kafka events, RAG) as HTML/SVG, built with agent skills. |
+| [**ponytail-experiments**](https://github.com/techmustknow/ponytail-experiments) | Side-by-side tests of the Ponytail skill for Claude Code, with and without it on the same prompt (Flask endpoint, React countdown), with results and how to reuse it. |
 
 ## Currently exploring
 
