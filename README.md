@@ -3,6 +3,7 @@
 **Senior Principal Architect** · Designing scalable, AI-ready systems
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-srinivas--mahakud-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/srinivas-mahakud)
+[![Medium](https://img.shields.io/badge/Medium-@srinivas--mahakud-000000?logo=medium&logoColor=white)](https://medium.com/@srinivas-mahakud)
 
 I design and lead the architecture of large-scale systems, and I'm hands-on with the newer GenAI stack. This is where I keep the experiments, reference implementations and demos behind that work.
 
@@ -44,6 +45,11 @@ I design and lead the architecture of large-scale systems, and I'm hands-on with
 - Agentic workflows and tool calling
 - Evaluating LLM output quality and reducing hallucinations
 
+## Writing
+
+I write about architecture, GenAI and engineering practice on Medium:
+**[medium.com/@srinivas-mahakud](https://medium.com/@srinivas-mahakud)**
+
 ## Let's connect
 
-The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/srinivas-mahakud).
+The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/srinivas-mahakud). My articles are on [Medium](https://medium.com/@srinivas-mahakud).
