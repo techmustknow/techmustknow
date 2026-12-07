@@ -35,6 +35,8 @@ I design and lead the architecture of large-scale systems, and I'm hands-on with
 | [**agentic-ai-work**](https://github.com/techmustknow/agentic-ai-work) | Notes and reference material on agentic AI systems. |
 | [**diagram-examples**](https://github.com/techmustknow/diagram-examples) | Example architecture and pipeline diagrams (CI/CD, Kafka events, RAG) as HTML/SVG, built with agent skills. |
 | [**ponytail-experiments**](https://github.com/techmustknow/ponytail-experiments) | Side-by-side tests of the Ponytail skill for Claude Code, with and without it on the same prompt (Flask endpoint, React countdown), with results and how to reuse it. |
+| [**sovereign-ai-poc**](https://github.com/techmustknow/sovereign-ai-poc) | Offline confidential document assistant: answers questions about a bank's policies in English and Hindi entirely on a laptop, with no cloud or external API. |
+| [**vibe-coding-prompts**](https://github.com/techmustknow/vibe-coding-prompts) | 15 copy-paste prompts that turn an app idea into a planned, documented, testable project before your AI coding agent writes code. |
 
 ## Currently exploring
 
